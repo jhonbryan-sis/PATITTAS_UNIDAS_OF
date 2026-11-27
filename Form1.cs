@@ -1,8 +1,8 @@
 namespace PATITTAS_UNIDAS
 {
-    public partial class Form1 : Form
+    public partial class PATITAS_UNIDAS : Form
     {
-        public Form1()
+        public PATITAS_UNIDAS()
         {
             InitializeComponent();
         }
